@@ -1,0 +1,12 @@
+{
+  "name": "tas-devri-pazari-relay",
+  "version": "1.0.0",
+  "description": "Tas Devri Pazari ucretsiz multiplayer relay sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
